@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Peterson Karani | Front-End Dev</title>
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Share+Tech+Mono&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
   <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
@@ -26,7 +27,7 @@
         <span class="status-dot"></span>
         AVAILABLE FOR PROJECTS
       </div>
-      <div class="hero-tag">// IT STUDENT · YEAR 3 · FRONT-END DEVELOPER</div>
+      <div class="hero-tag"> IT STUDENT · YEAR 3 · FRONT-END DEVELOPER</div>
       <h1 class="hero-name">
         <span class="glitch-wrap" data-text="PETERSON">PETERSON</span><br/>
         <span class="accent">KARANI</span>
@@ -175,28 +176,28 @@
         <p>Have a project, collab, or just want to talk tech? I'm always open. Drop a message or reach me on any platform below.</p>
         <div class="social-links">
           <a href="https://www.facebook.com/profile.php?id=61578203592080" target="_blank" class="social-link fb">
-            <span class="social-icon">📘</span>
+            <span class="social-icon"><i class="fab fa-facebook-f"></i></span>
             <div class="social-text">
               <span class="s-platform">FACEBOOK</span>
               <span class="s-handle">Peterson Karani</span>
             </div>
           </a>
           <a href="https://github.com/Karani05" target="_blank" class="social-link gh">
-            <span class="social-icon">🐙</span>
+            <span class="social-icon"><i class="fab fa-github"></i></span>
             <div class="social-text">
               <span class="s-platform">GITHUB</span>
               <span class="s-handle">Karani05</span>
             </div>
           </a>
           <a href="https://wa.me/qr/CPROPGPDX4ODH1" target="_blank" class="social-link wa">
-            <span class="social-icon">💬</span>
+            <span class="social-icon"><i class="fab fa-whatsapp"></i></span>
             <div class="social-text">
               <span class="s-platform">WHATSAPP</span>
               <span class="s-handle">+254 112 128 715</span>
             </div>
           </a>
           <a href="tel:0112128715" class="social-link ph">
-            <span class="social-icon">📞</span>
+            <span class="social-icon"><i class="fas fa-phone"></i></span>
             <div class="social-text">
               <span class="s-platform">PHONE</span>
               <span class="s-handle">0112 128 715</span>
@@ -205,19 +206,22 @@
         </div>
       </div>
  
-      <form class="contact-form" onsubmit="handleSubmit(event)">
+      <!-- ⚠️ Replace YOUR_FORM_ID below with the ID from formspree.io after signing up -->
+      <form class="contact-form" action="https://formspree.io/f/xwvzgagd" method="POST">
         <div class="form-group">
           <label class="form-label">// Name</label>
-          <input type="text" class="form-input" placeholder="Your name" />
+          <input type="text" name="name" class="form-input" placeholder="Your name" required />
         </div>
         <div class="form-group">
           <label class="form-label">// Email</label>
-          <input type="email" class="form-input" placeholder="your@email.com" />
+          <input type="email" name="email" class="form-input" placeholder="your@email.com" required />
         </div>
         <div class="form-group">
           <label class="form-label">// Message</label>
-          <textarea class="form-textarea" placeholder="What's on your mind?"></textarea>
+          <textarea name="message" class="form-textarea" placeholder="What's on your mind?" required></textarea>
         </div>
+        <!-- Hidden field so Formspree knows where to redirect after submit -->
+        <input type="hidden" name="_next" value="https://yourwebsite.com/#contact" />
         <button type="submit" class="btn-primary" style="align-self:flex-start">SEND MESSAGE</button>
       </form>
     </div>
@@ -226,10 +230,9 @@
   <!-- ── FOOTER ── -->
   <footer>
     <div class="footer-text">© 2026 PETERSON KARANI — <span>THE TECH GUY</span></div>
-    <div class="footer-text">BUILT WITH &lt;3 AND NEON</div>
+    <div class="footer-text">BUILT WITH ❤ BY <span>TECH SHADOW</span></div>
   </footer>
- 
+
   <script src="script.js"></script>
 </body>
 </html>
- 
